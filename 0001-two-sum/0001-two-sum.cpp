@@ -1,16 +1,28 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int, int> seen; // value -> index
+        // Brute Force
+        // int n = nums.size();
+        // for (int i=0; i<n; i++){
+        //     for (int j=i+1; j<n; j++){
+        //         if (nums[i] + nums[j] == target){
+        //             return {i,j};
+        //         }
+        //     }
+        // }
+        // return {};
 
-        for (int i = 0; i < (int)nums.size(); i++) {
+        // Optimization
+        unordered_map<int, int> seen; // store what I had seen so far
+        int n = nums.size();
+        for(int i=0; i<n; i++){
             int need = target - nums[i];
-            auto it = seen.find(need);
-            if (it != seen.end()) {
-                return {it->second, i};
+            if (seen.find(need) != seen.end()){
+                return {seen[need], i};
+            } else {
+                seen[nums[i]] = i;
             }
-            seen[nums[i]] = i;
         }
-        return {}; // unreachable if exactly one solution is guaranteed
+        return {};
     }
 };
