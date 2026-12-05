@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/JingtingL/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/JingtingL/Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/JingtingL/Leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/JingtingL/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/JingtingL/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/JingtingL/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/JingtingL/Leetcode/tree/master/0118-pascals-triangle) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JingtingL/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/JingtingL/Leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/JingtingL/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/JingtingL/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/JingtingL/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/JingtingL/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JingtingL/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/JingtingL/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/JingtingL/Leetcode/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/JingtingL/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/JingtingL/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/JingtingL/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/JingtingL/Leetcode/tree/master/0217-contains-duplicate) |
@@ -259,4 +262,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/JingtingL/Leetcode/tree/master/0739-daily-temperatures) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/JingtingL/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/JingtingL/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
