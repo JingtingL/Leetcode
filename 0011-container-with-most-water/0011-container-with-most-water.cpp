@@ -13,23 +13,25 @@ public:
         // }
         // return max;
 
-        //optimal
-        int n = height.size();
-        int best = 0;
-        int left=0, right=n-1;
-        while(left<right){
-            int curr = min(height[left],height[right])*(right-left);
-            if (curr > best){
-                best = curr;
+        //optimal 
+        
+        int n = height.size(); 
+        int left = 0, right = n-1; // left index, right index
+        int maxArea = 0;
+
+        while (left < right) { // need a left side and right side to contain water, so no <=
+            int currArea = min(height[left],height[right]) * (right-left);
+            if (currArea > maxArea){ // update to the container with more water if needed
+                maxArea = currArea;
             }
-            
-            if (height[left]>height[right]){
-                right--; // always move the smaller one, so we can attempt on raising the bar on the height
+
+            if(height[left] > height[right]){ // always choosing to keep the taller side
+                right--;
             } else {
                 left++;
             }
         }
 
-        return best;
+        return maxArea;
     }
 };
